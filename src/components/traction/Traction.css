@@ -1,0 +1,130 @@
+.traction {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.section {
+  width: 80%;
+  /* max-width: 650px; */
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: relative;
+}
+.card {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12), 0 8px 16px rgba(0, 0, 0, 0.08);
+  /* max-width: 420px; */
+  width: 100%;
+  padding: 40px 36px 50px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 24px;
+  /* border-bottom: 50px solid #142c57; */
+}
+/* Header with icon and title */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+.header svg {
+  width: 28px;
+  height: 28px;
+  fill: #1e3a8a; /* A strong blue */
+  flex-shrink: 0;
+}
+.header h2 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #1e3a8a;
+  user-select: none;
+}
+.subtitle {
+  color: #6b7280; /* Cool gray 500 */
+  font-weight: 500;
+  font-size: 0.875rem;
+  margin-top: -8px;
+  margin-bottom: 24px;
+  user-select: none;
+}
+/* Form and Inputs */
+form {
+  display: flex;
+  flex-direction: column;
+}
+label {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #374151;
+  display: block;
+  margin-bottom: 6px;
+}
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  border: 1.8px solid #d1d5db;
+  border-radius: 6px;
+  padding: 11px 16px 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #111827;
+  transition: border-color 0.3s, box-shadow 0.2s;
+  font-family: inherit;
+}
+input[type="text"],
+::placeholder {
+  font-weight: 500;
+  color: #9ca3af;
+}
+input[type="text"]:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 6px rgba(37, 99, 235, 0.4);
+}
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 28px;
+  font-size: 0.9rem;
+  user-select: none;
+}
+.button {
+  display: flex;
+  position: absolute;
+  width: 100%;
+  top: 100%;
+  right: 0.5px;
+}
+
+.pre-btn {
+  background: #012b39;
+  color: #fff;
+  width: 50%;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.next-btn {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  width: 50%;
+  gap: 10px;
+}

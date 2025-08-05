@@ -1,0 +1,34 @@
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.avatar {
+  background: #e6f0fa;
+  border-radius: 50%;
+  padding: 15px;
+  font-size: 20px;
+  color: #1e88e5;
+}
+
+.role {
+  color: #333;
+  font-size: 14px;
+}
+
+.info p {
+  margin-bottom: 5px;
+  font-size: 13px;
+  color: #555;
+}

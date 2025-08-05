@@ -1,0 +1,67 @@
+.financials {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.container {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  /* max-width: 400px; */
+}
+h1 {
+  color: #1e88e5;
+}
+p {
+  color: #555;
+}
+form {
+  display: flex;
+  flex-direction: column;
+}
+label {
+  /* margin-top: 10px; */
+  display: block;
+}
+input[type="text"] {
+  width: 100%;
+  /* padding: 10px; */
+  /* margin-top: 5px; */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.button {
+  display: flex;
+  position: absolute;
+  width: 100%;
+  top: 96%;
+  right: 0.5px;
+}
+
+.pre-btn {
+  background: #012b39;
+  color: #fff;
+  width: 50%;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.next-btn {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  width: 50%;
+  gap: 10px;
+}

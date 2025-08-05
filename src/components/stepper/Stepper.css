@@ -1,0 +1,65 @@
+.tab-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.tab-button {
+  background: none;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  color: #888;
+  text-align: center;
+  position: relative;
+  flex: 1;
+}
+
+.tab-button span {
+  display: block;
+  margin-bottom: 5px;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  background-color: #d8d8d8;
+  color: white;
+  border-radius: 50%;
+  margin: 0 auto 5px;
+}
+
+.tab-button.active span {
+  background-color: #003366;
+}
+
+.tab-button.active {
+  color: #003366;
+}
+
+.progress-track {
+  height: 4px;
+  background-color: #eee;
+  position: relative;
+  margin-top: 10px;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 4px;
+  background-color: #003366;
+  width: 16%; /* Default for first tab */
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+@media (max-width: 480px) {
+  body {
+    position: absolute;
+  }
+}
